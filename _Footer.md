@@ -1,1 +1,1 @@
-内容源：[scholay/scholay-wiki](https://github.com/scholay/scholay-wiki) · [官方网站 Wiki](https://www.scholay.com/wiki/)
+Scholay · [官方网站](https://www.scholay.com/) · [官网文档](https://www.scholay.com/wiki/) · [内容源与贡献](https://github.com/scholay/scholay-wiki)
