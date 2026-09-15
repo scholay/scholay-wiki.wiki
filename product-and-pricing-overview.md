@@ -34,6 +34,7 @@ Free 是注册后的默认方案。Pro 和 Max 提供更高的周期 AI 额度�
 
 - [AI 周期额度](ai-usage-quota) — 额度池、算力点、恢复周期和不同任务的消耗差异。
 - [会员体系](membership) — Free / Pro / Max 的档位和续费规则。
+- [选模型后大约能用多少次](ai-models-and-runtime-config#purchasing-power) — 价格页中的次数只是估算；按基础、经济和高级模型分开看更接近实际用量。
 
 ## 以结算页金额为准
 

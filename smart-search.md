@@ -103,6 +103,7 @@
 > 界面示意:智能搜索 · 1 篇已暂存、2 篇待选
 
 - [论文基础信息卡片的共同字段](https://www.scholay.com/wiki/marketing-pages-and-implementation-boundaries#reference-card) — 理解来源、作者、年份、DOI、OA 和指标，避免把暂存状态当成收藏。
+- [选模型后大约能用多少次](https://www.scholay.com/wiki/ai-models-and-runtime-config#purchasing-power) — 智能搜索按模型档位消耗额度，次数是估算而不是固定配额。
 
 ## 判断覆盖边界和停止时机
 

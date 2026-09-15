@@ -52,6 +52,7 @@
 智能搜索、Claw、Prism、智能审稿、分析、绘图与演示。
 
 - [AI 科研工作流](ai-research-workflows)
+- [选模型、思考深度和大约能用多少次](ai-models-and-runtime-config)
 - [Scholay智能助手](claw)
 - [智能助手附件、文库引用与 Skill](claw-attachments-and-references)
 - [智能助手界面导览](claw-interface-guide)
