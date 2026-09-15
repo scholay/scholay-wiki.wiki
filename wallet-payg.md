@@ -30,4 +30,4 @@
 
 - [额度耗尽了怎么办](quota-block-and-recovery) — 从被拦下的任务开启经费续用。
 - [查看充值订单](payment-orders) — 订单和支付记录。
-- [每 1,000 经费大约能用多少次](ai-models-and-runtime-config#purchasing-power) — 按模型档位估算经费购买力，不是固定可调用次数。
+- [模型与计价](ai-models-and-runtime-config#purchasing-power) — 按模型档位估算经费购买力，不是固定可调用次数。

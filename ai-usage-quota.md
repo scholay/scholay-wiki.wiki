@@ -17,7 +17,7 @@
 额度条显示的是"还剩多少"。具体数值可能会根据 Scholay 的经营条件、服务器和算力成本灵活调整，以账户资产页当时显示为准。
 
 - [怎样读懂剩余额度与进度状态](marketing-pages-and-implementation-boundaries#agent-status) — 区分剩余百分比、恢复时间、任务进度和停止状态，避免把进度条当作完成证据。
-- [不同模型档位大约能用多少次](ai-models-and-runtime-config#purchasing-power) — 按基础、经济和高级模型，对照 Pro、Max 和每 1,000 经费大约能完成多少次任务。
+- [模型与计价](ai-models-and-runtime-config#purchasing-power) — 按基础、经济和高级模型，对照 Pro、Max 和每 1,000 经费大约能完成多少次任务。
 
 ## 消耗与恢复
 

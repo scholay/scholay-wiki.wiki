@@ -43,4 +43,4 @@
 > 界面示意:智能审稿 · 产品内提交回执
 
 - [智能审稿结果怎么看](https://www.scholay.com/wiki/peer-review-results-guide) — 阅读四维评分、审稿人报告和主审决议。
-- [选模型、思考深度和大约能用多少次](https://www.scholay.com/wiki/ai-models-and-runtime-config) — 提交前可以自选模型；一次提交通常比普通问答更耗额度。
+- [模型与计价](https://www.scholay.com/wiki/ai-models-and-runtime-config) — 提交前可以自选模型；一次提交通常比普通问答更耗额度。

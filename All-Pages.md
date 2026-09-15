@@ -52,7 +52,6 @@
 智能搜索、Claw、Prism、智能审稿、分析、绘图与演示。
 
 - [AI 科研工作流](ai-research-workflows)
-- [选模型、思考深度和大约能用多少次](ai-models-and-runtime-config)
 - [Scholay智能助手](claw)
 - [智能助手附件、文库引用与 Skill](claw-attachments-and-references)
 - [智能助手界面导览](claw-interface-guide)
@@ -110,6 +109,7 @@
 - [AI 额度阻断与恢复](quota-block-and-recovery)
 - [会员购买、升级与续费规则](subscription-lifecycle)
 - [经费钱包与按量付费](wallet-payg)
+- [模型与计价](ai-models-and-runtime-config)
 
 ## 移动端与小程序
 
